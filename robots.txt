@@ -1,2 +1,9 @@
 User-agent: *
+2
 Allow: /
+3
+Disallow: /api/
+4
+
+5
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
